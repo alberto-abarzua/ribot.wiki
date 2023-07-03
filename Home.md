@@ -8,5 +8,6 @@ In addition to providing an overview of the system, this wiki also contains deta
 
 
 # Topics
+## Controller - Firmware
 
-## [Controller-Firmware Messages](https://github.com/alberto-abarzua/Robot-Arm-Control/wiki/Controller---Firmware-Messages-and-Codes)
+### [Controller-Firmware Messages](https://github.com/alberto-abarzua/Robot-Arm-Control/wiki/Controller---Firmware-Messages-and-Codes)

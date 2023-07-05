@@ -35,17 +35,17 @@ By convention, to easily determine the direction of a message, either Controller
 
 # Code `C` - Config
 
+## Config per Joint:
+- Args for each: (joint_idx,setting_value)
+
 - **C1:**
     - Set Homing direction
-    - args: joint_idx, homing_direction
 - **C3:**
     - Get Homing direction
-    - args: joint_idx
 - **C5:**
     - Set Speed Rads/s
-    - args: joint_idx, speed
 - **C7:**
-    - Get speed Rads/s
+    - Get Speed Rads/s
 - **C9:**
     - SET: steps_per_revolution_motor_axis
 - **C11:**

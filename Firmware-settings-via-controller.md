@@ -1,0 +1,9 @@
+```python
+class Settings(Enum):
+    HOMING_DIRECTION = 1
+    SPEED_RAD_PER_S = 5
+    STEPS_PER_REV_MOTOR_AXIS = 9
+    CONVERSION_RATE_AXIS_JOINTS = 13
+    HOMING_OFFSET_RADS = 17
+
+```

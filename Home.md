@@ -10,4 +10,6 @@ In addition to providing an overview of the system, this wiki also contains deta
 # Topics
 ## Controller - Firmware
 
-### [Messages | Status and Codes](https://github.com/alberto-abarzua/Robot-Arm-Control/wiki/Controller---Firmware-Messages-and-Codes)
+- [Messages | Status and Codes](https://github.com/alberto-abarzua/Robot-Arm-Control/wiki/Controller---Firmware-Messages-and-Codes)
+- [Firmware settings via controller](https://github.com/alberto-abarzua/Robot-Arm-Control/wiki/Firmware-settings-via-controller)
+

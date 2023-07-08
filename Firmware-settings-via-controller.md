@@ -4,8 +4,8 @@ These settings are not hardcoded, but rather, they are configured and set into t
 
 | Title                        | Description                                                                                           |
 | ---------------------------- | ----------------------------------------------------------------------------------------------------- |
-| HOMING_DIRECTION             | Specifies the direction for homing for each joint. (1 is clockwise, -1 is counterclockwise)           |
-| SPEED_RAD_PER_S              | Defines the speed for each joint. (Value in radians per second)                                       |
-| STEPS_PER_REV_MOTOR_AXIS     | Represents the number of steps per revolution for each motor axis per motor in each joint.           |
-| CONVERSION_RATE_AXIS_JOINTS  | The conversion rate from motor axis to joint angle for each joint.                                   |
-| HOMING_OFFSET_RADS           | The offset used for homing for each joint. (Value in radians)                                         |
+| `HOMING_DIRECTION`             | Specifies the direction for homing for each joint. (1 is clockwise, -1 is counterclockwise)           |
+| `SPEED_RAD_PER_S`              | Defines the speed for each joint. (Value in radians per second)                                       |
+| `STEPS_PER_REV_MOTOR_AXIS`     | Represents the number of steps per revolution for each motor axis per motor in each joint.           |
+| `CONVERSION_RATE_AXIS_JOINTS`  | The conversion rate from motor axis to joint angle for each joint.                                   |
+| `HOMING_OFFSET_RADS`           | The offset used for homing for each joint. (Value in radians)                                         |
